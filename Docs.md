@@ -12,7 +12,7 @@ Bem-vindo à documentação da aplicação Google Video Intelligence Dashboard! 
 6. [Componentes](#componentes)
 7. [Serviços](#serviços)
 8. [Contribuição](#contribuição)
-9. [Licença](#licença)
+ 
 
 ## Introdução
 
